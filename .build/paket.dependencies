@@ -2,7 +2,7 @@ source https://api.nuget.org/v3/index.json
 source https://red-gate.pkgs.visualstudio.com/_packaging/Main/nuget/v3/index.json
 
 # You'll probably need nuget.exe in order to `nuget restore`, `nuget pack` and `nuget push`
-nuget Nuget.CommandLine ~> 4.7.1
+nuget Nuget.CommandLine ~> 8.0.0
 
 # https://github.com/nightroman/Invoke-Build
 nuget Invoke-Build ~> 5.5 >= 5.5.5
